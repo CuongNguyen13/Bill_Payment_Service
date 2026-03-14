@@ -243,10 +243,7 @@ public class TransactionTest {
      * Run all tests
      */
     public void runAllTests() {
-        System.out.println("╔════════════════════════════════════════════════════════════╗");
-        System.out.println("║     Transaction System Test Suite                         ║");
-        System.out.println("╚════════════════════════════════════════════════════════════╝");
-        
+          
         try {
             testSuccessfulBillPayment();
             testFailedPaymentInsufficientBalance();
@@ -257,10 +254,6 @@ public class TransactionTest {
             testFailedCashInInvalidAmount();
             testReadOnlyOperations();
             testTransactionStatusTracking();
-            
-            System.out.println("\n╔════════════════════════════════════════════════════════════╗");
-            System.out.println("║     All Tests Completed Successfully!                    ║");
-            System.out.println("╚════════════════════════════════════════════════════════════╝");
         } catch (Exception e) {
             System.err.println("Test execution failed: " + e.getMessage());
             e.printStackTrace();
